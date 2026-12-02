@@ -1,16 +1,27 @@
-## Hi there 👋
+### Hi, I'm Shiwen (阿文)
 
-<!--
-**shiwen-vibe/shiwen-vibe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent builder exploring **AI visual experiments**, **code-driven 3D**, **AI short films**, and **open-source creative workflows**.
 
-Here are some ideas to get you started:
+I treat code and generative models as a unified visual studio: turning ideas into reproducible scenes, motion pieces, and reusable pipelines.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### What I'm Building
+
+- **Code-Driven 3D**: Procedural scenes, lighting, materials, and camera animation built through Python and Blender without manual GUI clicking.
+- **AI Short Films**: Narrative pacing, visual consistency, sound design, and multi-shot generative video production.
+- **Open Workflows**: Clean scripts, prompt architectures, and reproducible toolchains shared for other creators and developers.
+
+---
+
+#### Featured Work
+
+| Project | Focus | Description |
+| :--- | :--- | :--- |
+| [**ai-blender-visual-lab**](https://github.com/shiwen-vibe/ai-blender-visual-lab) | `Code-Driven 3D` · `Blender` | Zero-plugin pure-Python Blender 5.3 cinematic 3D scenes, breakdowns, and beginner prompt packs. |
+
+---
+
+#### Elsewhere
+
+Daily visual experiments, work-in-progress renders, and short film notes are posted on X: [**@heyshiwen**](https://x.com/heyshiwen)
